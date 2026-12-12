@@ -79,7 +79,7 @@ export function BarisBurger({ script }: WorldProps) {
               <Burger x={-130} y={340} s={0.5} wrap={TURUNCU} />
               <Burger x={130} y={340} s={0.5} wrap={KIRMIZI} />
             </g>
-            <text x={540} y={1320} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={26} letterSpacing={2} fill={L.muted}>2015 · İKİ GAZETE</text>
+            <text x={540} y={450} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={26} letterSpacing={2} fill={L.muted}>2015 · İKİ GAZETE</text>
           </g>
         )}
 
