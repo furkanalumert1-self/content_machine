@@ -25,7 +25,7 @@ function Packet({ x, y, s, fill = 1 }: { x: number; y: number; s: number; fill?:
       <path d="M-120 -170 L-100 -200 L100 -200 L120 -170" fill="#D8C49A" stroke="#B89C6A" strokeWidth={5} />
       <rect x={-130} y={170 - 300 * fill} width={260} height={300 * fill} fill={KAHVE} opacity={0.18} />
       <text y={-60} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={44} fill={KAHVE}>KAHVE</text>
-      <text y={-14} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={22} fill={KAHVE}>KAVRULMUŞ · ÖĞÜTÜLMÜŞ</text>
+      <text y={-14} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={17} fill={KAHVE}>KAVRULMUŞ · ÖĞÜTÜLMÜŞ</text>
       <text y={60} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={26} fill={KAHVE}>1871</text>
     </g>
   );
