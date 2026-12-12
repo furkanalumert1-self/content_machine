@@ -21,7 +21,7 @@ function Bank({ x, y, s, lock = 0, digital = false }: { x: number; y: number; s:
         </g>
       )}
       <rect x={-70} y={30} width={140} height={90} rx={12} fill="#2A2F35" opacity={0.25} />
-      <g transform={`translate(0,${75 - 10 * lock})`} opacity={0.4 + 0.6 * lock}>
+      <g transform={`translate(0,${75 - 10 * lock})`} opacity={digital ? 0.4 + 0.6 * lock : 0}>
         <rect x={-24} y={-10} width={48} height={40} rx={6} fill={SARI} />
         <path d="M-14 -10 L-14 -26 Q0 -44 14 -26 L14 -10" stroke={SARI} strokeWidth={8} fill="none" />
       </g>
@@ -105,8 +105,8 @@ export function Kumbara({ script }: WorldProps) {
               { l: 'ÇOCUK', s: 0.75 },
             ].map((g, i) => (
               <g key={g.l} opacity={gi(i)}>
-                <Figure x={230 + i * 310} y={1330} s={g.s} c={L.ink} face={i === 2 ? -1 : 1} />
-                <text x={230 + i * 310} y={1380} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={24} letterSpacing={2} fill={L.muted}>{g.l}</text>
+                <Figure x={230 + i * 310} y={1240} s={g.s} c={L.ink} face={i === 2 ? -1 : 1} />
+                <text x={230 + i * 310} y={1290} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={24} letterSpacing={2} fill={L.muted}>{g.l}</text>
               </g>
             ))}
             <text x={540} y={620} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={60} fill={L.ink}>Nesilden nesile.</text>
@@ -139,7 +139,7 @@ export function Kumbara({ script }: WorldProps) {
           <g opacity={gen}>
             <rect x={120} y={1060} width={840} height={22} rx={6} fill="#A47A4C" />
             <Bank x={700} y={940} s={0.6} />
-            <Figure x={340} y={1300} s={1.1} c={L.ink} face={1} />
+            <Figure x={340} y={1240} s={1.1} c={L.ink} face={1} />
             <path d="M370 1120 L640 960" stroke={L.accent} strokeWidth={5} strokeDasharray="12 10" opacity={glance} />
             <text x={540} y={620} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={60} fill={L.ink}>Göz önüne koy.</text>
           </g>
