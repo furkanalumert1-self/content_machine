@@ -35,7 +35,6 @@ function Book({ x, y, s, stars = 0, rot = 0 }: { x: number; y: number; s: number
       <rect x={-110} y={-150} width={220} height={300} rx={12} fill={KIRMIZI} />
       <rect x={-110} y={-150} width={22} height={300} fill="#8E1B15" />
       <text x={10} y={-60} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={40} fill="#FFFFFF">REHBER</text>
-      <text x={10} y={-20} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={20} fill="#FFFFFF" opacity={0.8}>1900</text>
       {[0, 1, 2].map((i) => (
         <text key={i} x={-40 + i * 50} y={70} textAnchor="middle" fontSize={50} fill="#F2C14E" opacity={Math.max(0, Math.min(1, stars * 3 - i))}>★</text>
       ))}
@@ -93,9 +92,9 @@ export function Rehber({ script }: WorldProps) {
 
         {free > 0 && (
           <g opacity={free}>
-            {Array.from({ length: 12 }, (_, i) => (
-              <g key={i} opacity={Math.max(0, Math.min(1, stack * 12 - i))}>
-                <Book x={300 + (i % 4) * 150} y={620 + Math.floor(i / 4) * 40} s={0.5} rot={(i % 3) - 1} />
+            {Array.from({ length: 8 }, (_, i) => (
+              <g key={i} opacity={Math.max(0, Math.min(1, stack * 8 - i))}>
+                <Book x={300 + (i % 4) * 160} y={600 + Math.floor(i / 4) * 170} s={0.45} rot={(i % 3) - 1} />
               </g>
             ))}
             <text x={540} y={960} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={90} fill={L.ink}>35.000 adet</text>
