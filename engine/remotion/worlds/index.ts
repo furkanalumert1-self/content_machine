@@ -14,6 +14,13 @@ import { Metro } from './Metro.tsx';
 import { Sise } from './Sise.tsx';
 import { Kemer } from './Kemer.tsx';
 import { Godiva } from './Godiva.tsx';
+import { Tabela } from './Tabela.tsx';
+import { Rehber } from './Rehber.tsx';
+import { Degirmen } from './Degirmen.tsx';
+import { BarisBurger } from './BarisBurger.tsx';
+import { Nugget } from './Nugget.tsx';
+import { Kumbara } from './Kumbara.tsx';
+import { Iki } from './Iki.tsx';
 import { Alici } from './Alici.tsx';
 import { Cizim } from './Cizim.tsx';
 import { Depo } from './Depo.tsx';
@@ -69,4 +76,11 @@ export const WORLDS: Record<string, ComponentType<WorldProps>> = {
   sise: Sise,
   kemer: Kemer,
   godiva: Godiva,
+  tabela: Tabela,
+  rehber: Rehber,
+  degirmen: Degirmen,
+  barisburger: BarisBurger,
+  nugget: Nugget,
+  kumbara: Kumbara,
+  iki: Iki,
 };

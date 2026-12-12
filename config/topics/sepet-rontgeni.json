@@ -9382,6 +9382,1285 @@
         ]
       },
       "big_number": "10 milyon+"
+    },
+    {
+      "key": "volvo-emniyet-kemeri",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Volvo",
+      "mechanism": "Paylaşarak sahiplenme",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Volvo emniyet kemerini buldu. Hem de bedava verdi",
+        "Volvo en büyük buluşunu herkese açtı",
+        "Volvo kemerin patentini kendine saklamadı"
+      ],
+      "cover": {
+        "line1": "Kemeri buldu,",
+        "line2": "herkese bedava verdi.",
+        "object": "emniyet kemeri",
+        "icon": "car",
+        "theme": "dark",
+        "number": "1 milyon+"
+      },
+      "fact": "Volvo'ya göre 1959'da geliştirdiği ve patentini ücretsiz açtığı üç noktalı emniyet kemeri en az 1 milyon hayat kurtardı.",
+      "mechanism_lines": [
+        "Volvo buluşu saklamadı, herkese açtı.",
+        "Güvenlik denince akla Volvo geldi."
+      ],
+      "action": [
+        "Bazen en büyük kazanç, iyi bir şeyi herkesle paylaşmaktır."
+      ],
+      "insight": "Paylaşılan iyi fikir, sahibini unutturmaz.",
+      "question": "Sen olsan bu buluşu paylaşır mıydın? 👇",
+      "tags": [
+        "#volvo",
+        "#marka"
+      ],
+      "facts": [
+        {
+          "text": "Üç noktalı emniyet kemeri 1959'da bir Volvo mühendisi tarafından geliştirildi.",
+          "source_label": "Volvo Group, Heritage",
+          "source_url": "https://www.volvogroup.com/en/about-us/heritage/three-point-safety-belt.html",
+          "source_type": "official",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Volvo kemerin patentini dünyaya ücretsiz verdi.",
+          "source_label": "Volvo Group, Heritage",
+          "source_url": "https://www.volvogroup.com/en/about-us/heritage/three-point-safety-belt.html",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Şirketin kendi anlatımı."
+        },
+        {
+          "text": "Volvo'ya göre bu buluş dünyada en az 1 milyon hayat kurtardı.",
+          "source_label": "Volvo Group, Heritage",
+          "source_url": "https://www.volvogroup.com/en/about-us/heritage/three-point-safety-belt.html",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Şirket tahmini; bağımsız sayım değil."
+        }
+      ],
+      "score": 87,
+      "story": {
+        "label": "Emniyet kemeri",
+        "pattern": "olay",
+        "headline": "Volvo en büyük buluşunu neden bedava verdi?",
+        "voice_model": "eleven_v4",
+        "world": "kemer",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Volvo emniyet kemerini buldu. Hem de bedava verdi.",
+            "show": {
+              "type": "title",
+              "text": "Kemeri buldu,",
+              "sub": "herkese bedava verdi."
+            }
+          },
+          {
+            "say": "1959. Bir Volvo mühendisi, bugün her arabada gördüğün üç noktalı emniyet kemerini geliştirdi.",
+            "show": {
+              "type": "rule",
+              "strike": "İki noktalı kemer",
+              "text": "Üç noktalı kemer."
+            }
+          },
+          {
+            "say": "Volvo bu buluşun patentini kendine saklamadı. Diğer bütün üreticiler de kullansın diye ücretsiz açtı.",
+            "show": {
+              "type": "rule",
+              "strike": "Sadece Volvo'da",
+              "text": "Herkese açık."
+            }
+          },
+          {
+            "say": "Volvo'ya göre bu kemer dünyada en az 1 milyon hayat kurtardı.",
+            "show": {
+              "type": "stat",
+              "value": "1 milyon+",
+              "label": "hayat · Volvo'nun tahmini",
+              "bar": 1,
+              "note": "KAYNAK: Volvo Group"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Volvo buluşu kendine saklasaydı, kemer sadece Volvo'larda kalacaktı. Herkese açınca her arabaya girebildi. Güvenlik denince de akla Volvo geldi.",
+            "show": {
+              "type": "chips",
+              "title": "Kazanılan şey",
+              "items": [
+                "Saklamadı",
+                "Herkese açtı",
+                "Güven = Volvo"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Bazen en büyük kazanç, iyi bir şeyi tek başına tutmak değil, herkesle paylaşmaktır.",
+            "show": {
+              "type": "rule",
+              "strike": "Tek başına tut",
+              "text": "Herkesle paylaş."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "1 milyon+"
+    },
+    {
+      "key": "ulker-godiva",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Ülker",
+      "mechanism": "Hazır marka satın alarak büyüme",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Ülker Godiva'yı aldı. Hem de 850 milyon dolara",
+        "Bisküvici Ülker lüks çikolata Godiva'yı aldı",
+        "Godiva'nın sahibi bir Türk şirketi"
+      ],
+      "cover": {
+        "line1": "Bisküvici Ülker,",
+        "line2": "Godiva'yı aldı.",
+        "object": "bisküvi ve çikolata kutusu",
+        "icon": "chocolate",
+        "theme": "dark",
+        "number": "850 milyon"
+      },
+      "fact": "2007'de Ülker'in bağlı olduğu Yıldız Holding, Belçikalı lüks çikolata markası Godiva'yı 850 milyon dolara satın aldı.",
+      "mechanism_lines": [
+        "Ülker lüks bir markayı sıfırdan kurmadı, hazır ve sevilen bir markayı aldı.",
+        "Bir gecede dünyanın lüks vitrinlerine girdi."
+      ],
+      "action": [
+        "Bir ürünü alırken etiketin arkasına bak: sahibi kim, şaşırabilirsin."
+      ],
+      "insight": "Etiketin önü markayı, arkası sahibini söyler.",
+      "question": "Godiva'nın Türk şirketine ait olduğunu biliyor muydun? 👇",
+      "tags": [
+        "#ülker",
+        "#godiva"
+      ],
+      "facts": [
+        {
+          "text": "Campbell, Godiva'yı 2007'de 850 milyon dolara Yıldız Holding'e satmayı kabul etti.",
+          "source_label": "Campbell basın bülteni (2007)",
+          "source_url": "https://www.thecampbellscompany.com/?p=2245",
+          "source_type": "official",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Godiva'nın yıllık satışı yaklaşık 500 milyon dolardı.",
+          "source_label": "Campbell basın bülteni (2007)",
+          "source_url": "https://www.thecampbellscompany.com/?p=2245",
+          "source_type": "official",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Capital'e göre 80 yıllık Belçikalı çikolata markasının alımı Türkiye tarihinin en büyük yurt dışı şirket satın alımı oldu.",
+          "source_label": "Capital (2008)",
+          "source_url": "https://www.capital.com.tr/yonetim/liderlik/31-sektore-girdi-simdi-hedef-ilk-2",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "2008 itibarıyla."
+        }
+      ],
+      "score": 86,
+      "story": {
+        "label": "Godiva",
+        "pattern": "olay",
+        "headline": "Ülker Godiva'yı neden aldı?",
+        "voice_model": "eleven_v4",
+        "world": "godiva",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Ülker Godiva'yı aldı. Hem de 850 milyon dolara.",
+            "show": {
+              "type": "title",
+              "text": "Bisküvici Ülker,",
+              "sub": "Godiva'yı aldı."
+            }
+          },
+          {
+            "say": "Bir yanda hepimizin bildiği bisküvici Ülker. Öbür yanda Belçika'nın 80 yıllık lüks çikolata markası Godiva.",
+            "show": {
+              "type": "rule",
+              "strike": "Bisküvi rafı",
+              "text": "Lüks vitrin."
+            }
+          },
+          {
+            "say": "2007'nin sonunda Ülker'in bağlı olduğu Yıldız Holding, Godiva'yı 850 milyon dolara satın aldı.",
+            "show": {
+              "type": "rule",
+              "strike": "Uzak bir marka",
+              "text": "Artık Türk şirketinin."
+            }
+          },
+          {
+            "say": "Godiva'nın yıllık satışı o dönem yaklaşık 500 milyon dolardı. Bu alım, Türkiye tarihinin en büyük yurt dışı şirket satın alımı olarak anıldı.",
+            "show": {
+              "type": "stat",
+              "value": "850 milyon",
+              "label": "dolar · 2007 · satın alma",
+              "bar": 1,
+              "note": "KAYNAK: Campbell (2007)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Ülker lüks bir markayı sıfırdan kurmaya çalışmadı. Hazır ve sevilen bir markayı aldı. Bir gecede dünyanın lüks vitrinlerine girdi.",
+            "show": {
+              "type": "chips",
+              "title": "Hamle",
+              "items": [
+                "Sıfırdan değil",
+                "Hazır marka",
+                "Lüks vitrin"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Bir dahaki sefere bir ürünü aldığında etiketin arkasına bak. Sahibi kim, şaşırabilirsin.",
+            "show": {
+              "type": "rule",
+              "strike": "Sadece ön yüz",
+              "text": "Etiketin arkası."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "850 milyon"
+    },
+    {
+      "key": "ihop-ihob",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "IHOP",
+      "mechanism": "Merak (bilmece) ile duyurma",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "IHOP adını değiştirdi. Hem de burger için",
+        "IHOP bir harfi değiştirdi, burger satışı uçtu",
+        "IHOP herkese bir bilmece sordu"
+      ],
+      "cover": {
+        "line1": "Bir harfi değiştirdi,",
+        "line2": "burger satışı uçtu.",
+        "object": "pankek ve burger",
+        "icon": "burger",
+        "theme": "warm",
+        "number": "4 kat"
+      },
+      "fact": "Şirket yöneticisine göre IHOP 2018'de adını geçici olarak IHOb yapınca 4 kat fazla burger sattı.",
+      "mechanism_lines": [
+        "IHOP 'burger yapıyoruz' demedi, bir bilmece sordu.",
+        "Herkes tahmin yürüttü, cevap gelince burgeri denemeye gitti."
+      ],
+      "action": [
+        "Merak reklamdan güçlüdür: insanlar cevabını bilmediği şeyin peşine düşer."
+      ],
+      "insight": "Merak, reklamdan daha çok konuşturur.",
+      "question": "Sen 'b' için ne tahmin ederdin? 👇",
+      "tags": [
+        "#ihop",
+        "#marka"
+      ],
+      "facts": [
+        {
+          "text": "Şirketin pazarlama müdürüne göre 2018'deki kampanyadan sonra 4 kat fazla burger satıldı.",
+          "source_label": "CNBC (2019)",
+          "source_url": "https://www.cnbc.com/2019/02/07/ihops-fake-name-change-helped-it-sell-4-times-more-burgers.html",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Şirket yöneticisinin beyanı."
+        },
+        {
+          "text": "En yoğun dönemde haftada 500 bin burger satılıyordu.",
+          "source_label": "CNBC (2019)",
+          "source_url": "https://www.cnbc.com/2019/02/07/ihops-fake-name-change-helped-it-sell-4-times-more-burgers.html",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Şirket beyanı."
+        },
+        {
+          "text": "Kampanyadan önce restoranlara gelen müşteri sayısı 10 çeyrektir düşüyordu.",
+          "source_label": "CNBC (2019)",
+          "source_url": "https://www.cnbc.com/2019/02/07/ihops-fake-name-change-helped-it-sell-4-times-more-burgers.html",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "score": 85,
+      "story": {
+        "label": "IHOb",
+        "pattern": "olay",
+        "headline": "IHOP adını neden değiştirdi?",
+        "voice_model": "eleven_v4",
+        "world": "tabela",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] IHOP adını değiştirdi. Hem de burger için.",
+            "show": {
+              "type": "title",
+              "text": "Bir harfi değiştirdi,",
+              "sub": "burger satışı uçtu."
+            }
+          },
+          {
+            "say": "IHOP, Amerika'nın en bilinen pankekçisi. Ama restoranlarına gelen müşteri sayısı 10 çeyrektir düşüyordu.",
+            "show": {
+              "type": "rule",
+              "strike": "Hep pankek",
+              "text": "Müşteri azalıyor."
+            }
+          },
+          {
+            "say": "2018 yazında IHOP, adını IHOb yapacağını duyurdu. Herkes sordu: b ne demek? Cevap: burger.",
+            "show": {
+              "type": "rule",
+              "strike": "IHOP",
+              "text": "IHOb."
+            }
+          },
+          {
+            "say": "Şirketin pazarlama müdürüne göre kampanyadan sonra 4 kat fazla burger satıldı. En yoğun dönemde haftada 500 bin burger.",
+            "show": {
+              "type": "stat",
+              "value": "4 kat",
+              "label": "burger satışı · şirket beyanı",
+              "bar": 1,
+              "note": "KAYNAK: CNBC (2019)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "IHOP burger yapıyoruz demedi. Bir bilmece sordu. Herkes tahmin yürüttü, cevap gelince de burgeri denemeye gitti.",
+            "show": {
+              "type": "chips",
+              "title": "İşe yarayan",
+              "items": [
+                "Bilmece",
+                "Merak",
+                "Deneme"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Merak reklamdan güçlüdür. İnsanlar cevabını bilmediği şeyin peşine düşer.",
+            "show": {
+              "type": "rule",
+              "strike": "Doğrudan söyle",
+              "text": "Merak uyandır."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "4 kat"
+    },
+    {
+      "key": "michelin-rehber",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Michelin",
+      "mechanism": "Ürün yerine sebep verme",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Michelin yemek rehberi çıkardı. Hem de lastikçiyken",
+        "Lastik şirketi dünyanın en ünlü restoran rehberini yaptı",
+        "Michelin yıldızının lastikle ilgisi ne?"
+      ],
+      "cover": {
+        "line1": "Lastikçi,",
+        "line2": "yemek rehberi yaptı.",
+        "object": "lastik ve rehber kitap",
+        "icon": "car",
+        "theme": "dark",
+        "number": "30 milyon+"
+      },
+      "fact": "Lastik üreticisi Michelin 1900'de sürücüler için 35.000 adet rehber basıp bedava dağıttı; şirkete göre 2017'ye kadar 30 milyondan fazla satıldı.",
+      "mechanism_lines": [
+        "Michelin lastik reklamı yapmadı, insanlara yola çıkmak için sebep verdi.",
+        "Ne kadar çok yol, o kadar çok lastik."
+      ],
+      "action": [
+        "Bir markanın seni en çok etkilediği an, işine yarayan bir şey verdiği andır."
+      ],
+      "insight": "Ürünü değil, ürünü kullanmak için sebebi sat.",
+      "question": "Michelin yıldızının lastikçiden geldiğini biliyor muydun? 👇",
+      "tags": [
+        "#michelin",
+        "#marka"
+      ],
+      "facts": [
+        {
+          "text": "1900'de Fransa'da resmi kayıtlı yalnızca 2.897 otomobil vardı.",
+          "source_label": "L'argus, La saga du Guide Michelin",
+          "source_url": "https://www.largus.fr/actualite-automobile/la-saga-du-guide-michelin-3690383.html",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "İlk rehber 35.000 adet basıldı ve ücretsiz dağıtıldı; 1920'den itibaren ücretli satıldı.",
+          "source_label": "L'argus, La saga du Guide Michelin",
+          "source_url": "https://www.largus.fr/actualite-automobile/la-saga-du-guide-michelin-3690383.html",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Yıldız sistemi 1926'da geldi; 1900'den 2017'ye kadar 30 milyondan fazla rehber satıldı.",
+          "source_label": "Michelin UK haberleri",
+          "source_url": "https://news.michelin.co.uk/articles/the-michelin-guide-restaurant-guide-of-records",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Şirket kaynağı."
+        }
+      ],
+      "score": 87,
+      "story": {
+        "label": "Michelin rehberi",
+        "pattern": "olay",
+        "headline": "Lastik şirketi neden yemek rehberi yaptı?",
+        "voice_model": "eleven_v4",
+        "world": "rehber",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Michelin yemek rehberi çıkardı. Hem de lastikçiyken.",
+            "show": {
+              "type": "title",
+              "text": "Lastikçi,",
+              "sub": "yemek rehberi yaptı."
+            }
+          },
+          {
+            "say": "1900, Fransa. Ülkede resmi kayıtlı sadece 2.897 otomobil var. Lastik üreticisi Michelin'in daha çok sürücüye ihtiyacı var.",
+            "show": {
+              "type": "rule",
+              "strike": "Az araba",
+              "text": "Az lastik."
+            }
+          },
+          {
+            "say": "Michelin sürücüler için küçük bir rehber hazırladı. 35.000 adet bastı ve bedava dağıttı.",
+            "show": {
+              "type": "rule",
+              "strike": "Lastik reklamı",
+              "text": "Bedava rehber."
+            }
+          },
+          {
+            "say": "1926'da rehbere yıldızlar geldi. Şirkete göre 1900'den 2017'ye kadar 30 milyondan fazla satıldı.",
+            "show": {
+              "type": "stat",
+              "value": "30 milyon+",
+              "label": "rehber · şirket kaynağı",
+              "bar": 1,
+              "note": "KAYNAK: Michelin UK"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Michelin lastik reklamı yapmadı, insanlara yola çıkmak için sebep verdi. Mantık basit: ne kadar çok yol, o kadar çok lastik.",
+            "show": {
+              "type": "chips",
+              "title": "Satılan şey",
+              "items": [
+                "Lastik değil",
+                "Yola çıkma sebebi",
+                "Yol = lastik"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Bir markanın seni en çok etkilediği an, ürününü değil, işine yarayan bir şeyi verdiği andır.",
+            "show": {
+              "type": "rule",
+              "strike": "Ürününü anlat",
+              "text": "İşe yarar bir şey ver."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "30 milyon+"
+    },
+    {
+      "key": "mehmet-efendi-kahve",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Kurukahveci Mehmet Efendi",
+      "mechanism": "Müşterinin zahmetini üstlenme",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Mehmet Efendi kahveyi öğütüp sattı. Hem de 1871'de",
+        "Hazır paket kahve bir zamanlar cesur bir fikirdi",
+        "Kahveyi evde kavurmaktan kurtaran dükkân"
+      ],
+      "cover": {
+        "line1": "Kahveyi öğütüp",
+        "line2": "hazır sattı.",
+        "object": "kahve çekirdeği ve fincan",
+        "icon": "coffee",
+        "theme": "warm",
+        "number": "60 ülke"
+      },
+      "fact": "Şirketin anlatımına göre Mehmet Efendi 1871'de kahveyi dükkânında kavurup öğüterek kâğıt paketlerde satmaya başladı; bugün kahveleri 60 ülkeye gidiyor.",
+      "mechanism_lines": [
+        "En zahmetli işi, kavurmayı ve öğütmeyi müşterinin yerine yaptı.",
+        "Müşteriye sadece pişirmek kaldı."
+      ],
+      "action": [
+        "Bugün sıradan gördüğün birçok kolaylık, bir zamanlar cesur bir fikirdi."
+      ],
+      "insight": "Müşterinin zahmetini üstlenen, alışkanlığını kazanır.",
+      "question": "Senin vazgeçemediğin hazır kolaylık ne? 👇",
+      "tags": [
+        "#türkkahvesi",
+        "#marka"
+      ],
+      "facts": [
+        {
+          "text": "19. yüzyılda kahve genelde evde kavrulmak üzere yeşil çekirdek olarak satılıyordu.",
+          "source_label": "Kurukahveci Mehmet Efendi, Tarihçe",
+          "source_url": "https://www.mehmetefendi.com/eng/about-us/history/mehmet-efendi",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Şirketin kendi anlatımı."
+        },
+        {
+          "text": "1871'de dükkânı devralınca çekirdeği dükkânda kavurup öğütmeye ve müşterinin önünde küçük kâğıt paketlere koymaya başladı.",
+          "source_label": "Kurukahveci Mehmet Efendi, Tarihçe",
+          "source_url": "https://www.mehmetefendi.com/eng/about-us/history/mehmet-efendi",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Şirketin kendi anlatımı; 'ilk' denmemeli."
+        },
+        {
+          "text": "Kahveleri bugün beş kıtada 60 ülkeye ihraç ediliyor.",
+          "source_label": "Cumhuriyet",
+          "source_url": "https://www.cumhuriyet.com.tr/is-dunyasi/154-yildir-turkiye-nin-kahvecisi-kurukahveci-mehmet-efendi-2409730",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Büyük olasılıkla şirket verisi."
+        }
+      ],
+      "score": 86,
+      "story": {
+        "label": "Kurukahveci",
+        "pattern": "olay",
+        "headline": "Kahveyi evde kavurmaktan kim kurtardı?",
+        "voice_model": "eleven_v4",
+        "world": "degirmen",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Mehmet Efendi kahveyi öğütüp sattı. Hem de 1871'de.",
+            "show": {
+              "type": "title",
+              "text": "Kahveyi öğütüp",
+              "sub": "hazır sattı."
+            }
+          },
+          {
+            "say": "O dönemde kahve çiğ, yeşil çekirdek olarak satılıyordu. Herkes evde kendisi kavuruyordu.",
+            "show": {
+              "type": "rule",
+              "strike": "Hazır kahve",
+              "text": "Yeşil çekirdek."
+            }
+          },
+          {
+            "say": "1871'de Mehmet Efendi kahveyi dükkânında kavurup öğüttü. Müşterinin önünde küçük kâğıt paketlere koyup hazır sattı.",
+            "show": {
+              "type": "rule",
+              "strike": "Evde kavur",
+              "text": "Dükkânda hazır."
+            }
+          },
+          {
+            "say": "Şirkete göre bugün kahveleri beş kıtada 60 ülkeye gidiyor.",
+            "show": {
+              "type": "stat",
+              "value": "60 ülke",
+              "label": "beş kıta · basına göre",
+              "bar": 1,
+              "note": "KAYNAK: Cumhuriyet"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "En zahmetli işi, kavurmayı ve öğütmeyi müşterinin yerine yaptı. Müşteriye sadece pişirmek kaldı.",
+            "show": {
+              "type": "chips",
+              "title": "Satılan şey",
+              "items": [
+                "Kavurma yok",
+                "Öğütme yok",
+                "Sadece pişir"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Bugün sıradan gördüğün hazır paket kahve, bir zamanlar cesur bir fikirdi.",
+            "show": {
+              "type": "rule",
+              "strike": "Sıradan",
+              "text": "Bir zamanlar cesur fikir."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "60 ülke"
+    },
+    {
+      "key": "burger-king-mcwhopper",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Burger King",
+      "mechanism": "Rakibe herkesin önünde el uzatma",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Burger King McDonald's'a barış önerdi. Hem de gazetede",
+        "Burger King ezeli rakibine ortak burger önerdi",
+        "McWhopper neden hiç yapılmadı?"
+      ],
+      "cover": {
+        "line1": "Rakibine",
+        "line2": "barış önerdi.",
+        "object": "yarım yarım burger",
+        "icon": "burger",
+        "theme": "warm",
+        "number": "21 Eylül"
+      },
+      "fact": "Burger King 2015'te gazetelere tam sayfa ilan verip McDonald's'a 21 Eylül'de bir günlüğüne ortak McWhopper yapmayı önerdi; McDonald's kibarca reddetti.",
+      "mechanism_lines": [
+        "Burger King kaybetmeyeceği bir teklif yaptı.",
+        "Kabul edilse tarih olacaktı, reddedilse bile teklifi yapan hatırlanacaktı."
+      ],
+      "action": [
+        "Rekabette bazen en güçlü hamle, herkesin önünde el uzatmaktır."
+      ],
+      "insight": "Herkesin önünde uzatılan el, saldırıdan daha akılda kalır.",
+      "question": "Sen McDonald's olsan kabul eder miydin? 👇",
+      "tags": [
+        "#burgerking",
+        "#rekabet"
+      ],
+      "facts": [
+        {
+          "text": "Teklif 2015'te The New York Times ve Chicago Tribune'de tam sayfa ilanlarla yapıldı.",
+          "source_label": "Fortune (2015)",
+          "source_url": "https://fortune.com/2015/08/26/burger-king-mcdonalds/",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Etkinlik 21 Eylül'de olacak, gelir Peace One Day adlı barış derneğine gidecekti.",
+          "source_label": "Fortune (2015)",
+          "source_url": "https://fortune.com/2015/08/26/burger-king-mcdonalds/",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "McDonald's niyeti sevdiklerini ama iki markanın daha büyük bir şey yapabileceğini söyleyerek teklifi geri çevirdi.",
+          "source_label": "Fortune (2015)",
+          "source_url": "https://fortune.com/2015/08/26/burger-king-mcdonalds/",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "McWhopper hiç yapılmadı."
+        }
+      ],
+      "score": 85,
+      "story": {
+        "label": "McWhopper",
+        "pattern": "olay",
+        "headline": "Burger King rakibine neden barış önerdi?",
+        "voice_model": "eleven_v4",
+        "world": "barisburger",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Burger King McDonald's'a barış önerdi. Hem de gazetede.",
+            "show": {
+              "type": "title",
+              "text": "Rakibine",
+              "sub": "barış önerdi."
+            }
+          },
+          {
+            "say": "2015. Burger King, New York Times ve Chicago Tribune'e tam sayfa ilan verdi. Muhatabı: ezeli rakibi McDonald's.",
+            "show": {
+              "type": "rule",
+              "strike": "Rakibe saldırı",
+              "text": "Rakibe mektup."
+            }
+          },
+          {
+            "say": "Teklif şuydu: bir günlüğüne barışalım, iki burgeri birleştirip McWhopper yapalım. 21 Eylül'de, geliri de bir barış derneğine gitsin.",
+            "show": {
+              "type": "rule",
+              "strike": "İki ayrı burger",
+              "text": "Tek McWhopper."
+            }
+          },
+          {
+            "say": "McDonald's kibarca reddetti. Niyeti sevdiklerini ama daha büyük bir şey yapabileceklerini söyledi. McWhopper hiç yapılmadı.",
+            "show": {
+              "type": "rule",
+              "strike": "McWhopper",
+              "text": "Hiç yapılmadı."
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Burger King kaybetmeyeceği bir teklif yaptı. Kabul edilse tarihi bir ortaklık olacaktı. Reddedilse bile, barışı öneren taraf olarak hatırlanacaktı.",
+            "show": {
+              "type": "chips",
+              "title": "Teklifin iki ucu",
+              "items": [
+                "Kabul: tarih",
+                "Ret: yine konuşulur",
+                "İki yol da kazanç"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Rekabette bazen en güçlü hamle saldırmak değil, herkesin önünde el uzatmaktır.",
+            "show": {
+              "type": "rule",
+              "strike": "Saldır",
+              "text": "El uzat."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "21 Eylül"
+    },
+    {
+      "key": "wendys-nugget-rekor",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Wendy's",
+      "mechanism": "Oyunlu meydan okuma",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Wendy's 18 milyon retweet istedi. Nugget için",
+        "Bir nugget sorusu dünya rekoru kırdı",
+        "Wendy's imkânsız bir hedef koydu"
+      ],
+      "cover": {
+        "line1": "Bir nugget sorusu",
+        "line2": "rekor kırdı.",
+        "object": "nugget kutusu",
+        "icon": "burger",
+        "theme": "warm",
+        "number": "3,42 milyon"
+      },
+      "fact": "2017'de Wendy's bir yıl bedava nugget için 18 milyon retweet istedi; tweet 3,42 milyon kez paylaşılıp rekor kırdı, Wendy's yine de nuggetları verdi.",
+      "mechanism_lines": [
+        "Wendy's imkânsız bir hedef koyup herkesi oyuna davet etti.",
+        "Hedef tutmadı ama söz tutuldu; kaybeden olmadı."
+      ],
+      "action": [
+        "Eğlenceli bir meydan okuma, binlerce kişiyi gönüllü reklamcıya çevirebilir."
+      ],
+      "insight": "İyi bir oyun, reklamdan daha çok paylaşılır.",
+      "question": "Sen bu tweeti paylaşır mıydın? 👇",
+      "tags": [
+        "#wendys",
+        "#sosyalmedya"
+      ],
+      "facts": [
+        {
+          "text": "2017'de Wendy's'in cevabı 18 milyon oldu; hedef tutmasa da nuggetları verdi.",
+          "source_label": "CBS Pittsburgh (2017)",
+          "source_url": "https://www.cbsnews.com/pittsburgh/news/wendys-nuggets-retweet-record",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Tweet 3,42 milyon kez retweet edilerek o güne kadar en çok retweet edilen paylaşım oldu.",
+          "source_label": "TechCrunch (2017)",
+          "source_url": "https://techcrunch.com/2017/05/09/nuggsforcarter/",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "2017 itibarıyla."
+        },
+        {
+          "text": "Wendy's ayrıca bir evlat edinme vakfına 100 bin dolar bağışladı.",
+          "source_label": "CBS Pittsburgh (2017)",
+          "source_url": "https://www.cbsnews.com/pittsburgh/news/wendys-nuggets-retweet-record",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "score": 85,
+      "story": {
+        "label": "Nugget rekoru",
+        "pattern": "olay",
+        "headline": "Bir nugget sorusu nasıl rekor kırdı?",
+        "voice_model": "eleven_v4",
+        "world": "nugget",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Wendy's 18 milyon retweet istedi. Nugget için.",
+            "show": {
+              "type": "title",
+              "text": "Bir nugget sorusu",
+              "sub": "rekor kırdı."
+            }
+          },
+          {
+            "say": "2017. Bir lise öğrencisi Twitter'da Wendy's'e sordu: bir yıl bedava nugget için kaç retweet gerekir?",
+            "show": {
+              "type": "rule",
+              "strike": "Bir soru",
+              "text": "Bir meydan okuma."
+            }
+          },
+          {
+            "say": "Wendy's'in cevabı kısaydı: 18 milyon. İmkânsız bir hedef. Ama internet oyuna katıldı.",
+            "show": {
+              "type": "rule",
+              "strike": "İmkânsız",
+              "text": "Herkes oyunda."
+            }
+          },
+          {
+            "say": "Tweet 3,42 milyon kez paylaşıldı ve o güne kadar en çok retweet edilen paylaşım oldu.",
+            "show": {
+              "type": "stat",
+              "value": "3,42 milyon",
+              "label": "retweet · 2017 rekoru",
+              "bar": 1,
+              "note": "KAYNAK: TechCrunch (2017)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Hedef tutmadı ama Wendy's nuggetları yine verdi. Üstüne bir vakfa 100 bin dolar bağışladı. Kaybeden olmadı.",
+            "show": {
+              "type": "chips",
+              "title": "İşe yarayan",
+              "items": [
+                "İmkânsız hedef",
+                "Herkes oyunda",
+                "Söz tutuldu"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Eğlenceli bir meydan okuma, binlerce kişiyi gönüllü reklamcıya çevirebilir.",
+            "show": {
+              "type": "rule",
+              "strike": "Reklam ver",
+              "text": "Oyun kur."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "3,42 milyon"
+    },
+    {
+      "key": "is-bankasi-kumbara",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Türkiye İş Bankası",
+      "mechanism": "Alışkanlığı eşyayla hatırlatma",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "İş Bankası evlere kumbara dağıttı. Hem de 1928'de",
+        "Neredeyse her evde olan kumbaranın hikâyesi",
+        "İş Bankası öğüt vermedi, kumbara verdi"
+      ],
+      "cover": {
+        "line1": "Öğüt vermedi,",
+        "line2": "kumbara verdi.",
+        "object": "metal kumbara",
+        "icon": "gift",
+        "theme": "warm",
+        "number": "1928"
+      },
+      "fact": "İş Bankası tasarruf alışkanlığını yaygınlaştırmak için 1928'de kumbara dağıtmaya başladı; bugünkü dijital kumbaranın bozuk para bölmesi şubede açılıyor.",
+      "mechanism_lines": [
+        "Banka öğüt vermek yerine evin içine biriktirmeyi hatırlatan bir eşya koydu.",
+        "Kumbara her gün göz önündeydi."
+      ],
+      "action": [
+        "Bir alışkanlığı değiştirmenin en kolay yolu, onu hatırlatan bir eşyayı göz önüne koymaktır."
+      ],
+      "insight": "Göz önündeki eşya, öğütten daha çok hatırlatır.",
+      "question": "Senin de çocukken kumbaran var mıydı? 👇",
+      "tags": [
+        "#kumbara",
+        "#marka"
+      ],
+      "facts": [
+        {
+          "text": "İş Bankası kumbarası 1928'de dağıtılmaya başlandı.",
+          "source_label": "Time Out İstanbul",
+          "source_url": "https://www.timeout.com/istanbul/tr/sanat/evinizin-kasasi-is-bankasi-kumbarasi",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Banka, tasarruf alışkanlığını yaratmak ve yaygınlaştırmak için halkı kumbarayla tanıştırdığını; dedelerimizin, babalarımızın, annelerimizin de çocukluğunda birer kumbara olduğunu söylüyor.",
+          "source_label": "Türkiye İş Bankası, İlklerimiz",
+          "source_url": "https://www.isbank.com.tr/TR/hakkimizda/bizi-taniyin/tarihimiz/ilklerimiz/Sayfalar/ilklerimiz.aspx",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Şirketin kendi anlatımı."
+        },
+        {
+          "text": "Bugünkü Dijital Kumbara'nın bozuk para bölmesi yalnızca şubeye başvurularak açılabiliyor.",
+          "source_label": "Türkiye İş Bankası, Dijital Kumbara Sözleşmesi",
+          "source_url": "https://www.isbank.com.tr/contentmanagement/IsbankContractsAndForms/2018/ekim/dijitalkumbarasozlesmesi.pdf",
+          "source_type": "official",
+          "checked_at": "2026-12-12",
+          "note": "Yalnızca dijital kumbara için."
+        }
+      ],
+      "score": 84,
+      "story": {
+        "label": "Kumbara",
+        "pattern": "olay",
+        "headline": "İş Bankası evlere neden kumbara dağıttı?",
+        "voice_model": "eleven_v4",
+        "world": "kumbara",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] İş Bankası evlere kumbara dağıttı. Hem de 1928'de.",
+            "show": {
+              "type": "title",
+              "text": "Öğüt vermedi,",
+              "sub": "kumbara verdi."
+            }
+          },
+          {
+            "say": "1928. İş Bankası, tasarruf alışkanlığını yaymak için evlere kumbara dağıtmaya başladı.",
+            "show": {
+              "type": "rule",
+              "strike": "Biriktirin öğüdü",
+              "text": "Evde bir kumbara."
+            }
+          },
+          {
+            "say": "Kumbara evlerin rafına girdi. Bankaya göre dedelerimizin, babalarımızın, annelerimizin çocukluğunda birer kumbara vardı.",
+            "show": {
+              "type": "rule",
+              "strike": "Bir eşya",
+              "text": "Nesilden nesile."
+            }
+          },
+          {
+            "say": "Bugün kumbara dijital. Ama bozuk para bölmesi hâlâ ancak şubede açılabiliyor.",
+            "show": {
+              "type": "rule",
+              "strike": "Evde aç",
+              "text": "Şubede açılır."
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Banka para biriktirin diye öğüt vermedi. Evin içine biriktirmeyi hatırlatan bir eşya koydu. Kumbara her gün göz önündeydi.",
+            "show": {
+              "type": "chips",
+              "title": "İşe yarayan",
+              "items": [
+                "Öğüt değil",
+                "Bir eşya",
+                "Her gün göz önünde"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Bir alışkanlığı değiştirmenin en kolay yolu, onu hatırlatan bir eşyayı göz önüne koymaktır.",
+            "show": {
+              "type": "rule",
+              "strike": "Kendine söz ver",
+              "text": "Göz önüne koy."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "1928"
+    },
+    {
+      "key": "avis-iki-numara",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Avis",
+      "mechanism": "Zayıflığı söze çevirme",
+      "callypso_feature": "Genel içerik",
+      "status": "dogrulandi",
+      "hooks": [
+        "Avis ikinci olduğunu ilan etti. Hem de reklamda",
+        "Avis 'biz iki numarayız' dedi",
+        "İkinci olmayı itiraf eden marka kazandı"
+      ],
+      "cover": {
+        "line1": "İkinci olduğunu",
+        "line2": "reklamda söyledi.",
+        "object": "araba anahtarı ve 2 rozeti",
+        "icon": "car",
+        "theme": "dark",
+        "number": "%28"
+      },
+      "fact": "TIME'a göre Avis 1960'larda 'yalnızca 2 numarayız, daha çok çabalıyoruz' kampanyasıyla kiralamalarını %28 artırdı.",
+      "mechanism_lines": [
+        "Avis zayıf yanını saklamadı, onu bir söze çevirdi.",
+        "İnsanlar dürüstlüğe ve çabalayan ikinciye ısındı."
+      ],
+      "action": [
+        "Zayıf yanını açıkça söyleyip yanına bir söz eklersen insanlar sana daha çok güvenir."
+      ],
+      "insight": "Dürüstçe söylenen zayıflık, güvene dönüşür.",
+      "question": "Sen ikinci olduğunu söyleyen markaya güvenir miydin? 👇",
+      "tags": [
+        "#avis",
+        "#reklam"
+      ],
+      "facts": [
+        {
+          "text": "1960'larda reklamların ana mesajı 'Avis yalnızca 2 numara' ve 'Daha çok çabalıyoruz' idi.",
+          "source_label": "TIME (1964)",
+          "source_url": "https://time.com/archive/6872138/advertising-trying-harder",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "TIME'ın 1964 haberine göre kampanya başladığından beri Avis'in kiralamaları %28 arttı.",
+          "source_label": "TIME (1964)",
+          "source_url": "https://time.com/archive/6872138/advertising-trying-harder",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Dönemin basını."
+        },
+        {
+          "text": "Avis'in filosu 16.600 araçtan 36.000'e çıktı; lider rakibin 3 kat fazla aracı vardı.",
+          "source_label": "TIME (1964)",
+          "source_url": "https://time.com/archive/6872138/advertising-trying-harder",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        }
+      ],
+      "score": 85,
+      "story": {
+        "label": "İki numara",
+        "pattern": "olay",
+        "headline": "Avis neden ikinci olduğunu söyledi?",
+        "voice_model": "eleven_v4",
+        "world": "iki",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Avis ikinci olduğunu ilan etti. Hem de reklamda.",
+            "show": {
+              "type": "title",
+              "text": "İkinci olduğunu",
+              "sub": "reklamda söyledi."
+            }
+          },
+          {
+            "say": "1960'lar, Amerika. Araç kiralamada herkes en iyisi biziz diyor. Avis ise sektörde ikinci.",
+            "show": {
+              "type": "rule",
+              "strike": "En iyisi biziz",
+              "text": "Biz ikinciyiz."
+            }
+          },
+          {
+            "say": "Avis reklamına tam olarak bunu yazdı: Avis yalnızca 2 numara. O yüzden daha çok çabalıyoruz.",
+            "show": {
+              "type": "rule",
+              "strike": "Saklamak",
+              "text": "Söze çevirmek."
+            }
+          },
+          {
+            "say": "TIME'a göre kampanyadan sonra Avis'in kiralamaları yüzde 28 arttı. Filosu 16.600 araçtan 36.000'e çıktı.",
+            "show": {
+              "type": "stat",
+              "value": "%28",
+              "label": "kiralama artışı · TIME (1964)",
+              "bar": 1,
+              "note": "KAYNAK: TIME (1964)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Avis zayıf yanını saklamadı, onu bir söze çevirdi: daha çok çalışacağız. İnsanlar dürüstlüğe ve çabalayan ikinciye ısındı.",
+            "show": {
+              "type": "chips",
+              "title": "İşe yarayan",
+              "items": [
+                "Dürüstlük",
+                "Bir söz",
+                "Çabalayan ikinci"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Zayıf yanını saklamak yerine açıkça söyleyip yanına bir söz eklersen, insanlar sana daha çok güvenir.",
+            "show": {
+              "type": "rule",
+              "strike": "Zayıflığı sakla",
+              "text": "Söyle ve söz ver."
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi hikâyeler için takip et, yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "%28"
     }
   ]
 }
