@@ -8812,6 +8812,576 @@
         ]
       },
       "big_number": "1,4 milyon"
+    },
+    {
+      "key": "arcelik-telve-cezve",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Arçelik",
+      "mechanism": "Zahmeti kaldırma (ritüeli koruyarak)",
+      "callypso_feature": "Ürün sayfası (kullanım videosu)",
+      "status": "dogrulandi",
+      "hooks": [
+        "Arçelik cezveyi fişe taktı. Hem de 2004'te",
+        "Arçelik Türk kahvesini tek tuşa indirdi",
+        "Arçelik kahveyi değil, zahmeti değiştirdi"
+      ],
+      "cover": {
+        "line1": "Cezveyi fişe taktı,",
+        "line2": "ritüele dokunmadı.",
+        "object": "cezve ve kahve makinesi",
+        "icon": "coffee",
+        "theme": "warm",
+        "number": "5 milyon+"
+      },
+      "fact": "Arçelik'in açıklamasına göre 2004'te çıkan Telve, 32 ülkede 5 milyondan fazla kullanıcıya ulaştı; 2023'te 500 bin adetle rekor satış yaptı.",
+      "mechanism_lines": [
+        "Arçelik ritüeli değiştirmedi, sadece zahmetini aldı.",
+        "Müşteri alışkanlığından vazgeçmek zorunda kalmadı."
+      ],
+      "action": [
+        "Müşterinin vazgeçmediği bir alışkanlığı bozmadan kolaylaştıran bir set hazırla.",
+        "Ürün sayfana üç adımda nasıl kullanılır videosu koy."
+      ],
+      "insight": "Müşteri alışkanlığını değil, zahmetini bırakmak ister.",
+      "question": "Senin müşterin neye zahmet diyor? 👇",
+      "tags": [
+        "#arçelik",
+        "#türkkahvesi"
+      ],
+      "facts": [
+        {
+          "text": "Arçelik ilk Türk kahvesi makinesini 2004'te Telve adıyla üretti.",
+          "source_label": "Ekonomi Gazetesi",
+          "source_url": "https://www.ekonomigazetesi.com/sektor-haberleri/turk-kahvesinin-globalde-20-bin-sunum-elcisi-var-26908",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "'İlk' iddiası şirket kaynaklı."
+        },
+        {
+          "text": "Şirket yöneticisinin açıklamasına göre 32 ülkede 5 milyondan fazla Telve kahve severlerle buluştu.",
+          "source_label": "Türkiye Gazetesi (2024)",
+          "source_url": "https://www.turkiyegazetesi.com.tr/ekonomi/arcelik-32-ulkede-kultur-elcisi-oldu-1078753",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Şirket beyanı."
+        },
+        {
+          "text": "Telve 2023'te 500 bin adetle tarihindeki en yüksek satışı yaptı.",
+          "source_label": "Türkiye Gazetesi (2024)",
+          "source_url": "https://www.turkiyegazetesi.com.tr/ekonomi/arcelik-32-ulkede-kultur-elcisi-oldu-1078753",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Şirket beyanı."
+        }
+      ],
+      "score": 86,
+      "story": {
+        "label": "Cezve",
+        "pattern": "olay",
+        "headline": "Arçelik Türk kahvesinde neyi değiştirdi?",
+        "voice_model": "eleven_v4",
+        "world": "cezve",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Arçelik cezveyi fişe taktı. Hem de 2004'te.",
+            "show": {
+              "type": "title",
+              "text": "Cezveyi fişe taktı,",
+              "sub": "ritüele dokunmadı."
+            }
+          },
+          {
+            "say": "Türk kahvesi cezvede pişer. Başında durursun, köpüğü kaçmasın diye beklersin.",
+            "show": {
+              "type": "rule",
+              "strike": "Başında bekle",
+              "text": "Köpük kaçmasın."
+            }
+          },
+          {
+            "say": "Arçelik 2004'te Telve adıyla, tuşa basınca kahveyi kendisi pişiren bir makine çıkardı. Fincan aynı, köpük aynı.",
+            "show": {
+              "type": "rule",
+              "strike": "Cezve başında",
+              "text": "Tek tuş."
+            }
+          },
+          {
+            "say": "Şirketin açıklamasına göre 32 ülkede 5 milyondan fazla Telve satıldı. 2023'te 500 bin adetle rekor kırdı.",
+            "show": {
+              "type": "stat",
+              "value": "5 milyon+",
+              "label": "32 ülke · şirket açıklaması",
+              "bar": 1,
+              "note": "KAYNAK: Türkiye Gazetesi (2024)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Arçelik ritüeli değiştirmedi, sadece zahmetini aldı. Müşteri alışkanlığından vazgeçmek zorunda kalmadı.",
+            "show": {
+              "type": "chips",
+              "title": "Satan şey",
+              "items": [
+                "Aynı fincan",
+                "Aynı köpük",
+                "Zahmet yok"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Müşterinin vazgeçmediği bir alışkanlığı bozmadan kolaylaştır. Ürün sayfana üç adımda nasıl kullanılır videosu koy.",
+            "show": {
+              "type": "phone",
+              "app": "Senin mağazan",
+              "title": "Üç adımda kullanım",
+              "body": "Kısa video · ürün sayfasında",
+              "time": "13:30"
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi 25 taktik için yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "5 milyon+"
+    },
+    {
+      "key": "kfc-kova-ozur",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "KFC",
+      "mechanism": "Dürüst ve esprili özür",
+      "callypso_feature": "Otomatik mesajlar (gecikme bildirimi)",
+      "status": "dogrulandi",
+      "hooks": [
+        "KFC özrü kovaya yazdı. Hem de harfleri karıştırarak",
+        "KFC'nin tavuğu bitti, özrü ödül aldı",
+        "KFC hatayı saklamadı, kovaya yazdı"
+      ],
+      "cover": {
+        "line1": "Tavuk bitti,",
+        "line2": "özür ödül aldı.",
+        "object": "boş tavuk kovası",
+        "icon": "newspaper",
+        "theme": "dark",
+        "number": "1 milyar+"
+      },
+      "fact": "Şubat 2018'de İngiltere'de tavuk sıkıntısı yüzlerce KFC şubesini kapattı; ajansa göre esprili özür ilanı 3 ayda 1 milyardan fazla erişime ulaştı.",
+      "mechanism_lines": [
+        "KFC hatayı saklamadı.",
+        "Kısa, dürüst ve esprili özür öfkeyi paylaşılan bir şakaya çevirdi."
+      ],
+      "action": [
+        "Kargo gecikirse etkilenen müşteriye hemen kısa bir bilgi mesajı at: ne oldu, ne zaman düzelecek.",
+        "Bu mesaja indirim ya da kampanya ekleme; sadece dürüst ol."
+      ],
+      "insight": "İyi bir özür, hatadan daha akılda kalır.",
+      "question": "Senin en son gecikmen nasıl bitti? 👇",
+      "tags": [
+        "#kfc",
+        "#müşterideneyimi"
+      ],
+      "facts": [
+        {
+          "text": "Şubat 2018'deki tavuk sıkıntısı İngiltere'de yüzlerce KFC şubesini kapattı; özür tam sayfa gazete ilanıyla verildi.",
+          "source_label": "Fortune (2018)",
+          "source_url": "https://fortune.com/2018/02/23/kfc-chicken-shortage-apology",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Ajansın vaka sayfasına göre kampanya 3 ayda 1 milyardan fazla kazanılmış erişim sağladı.",
+          "source_label": "Campaign Asia ajans vaka sayfası",
+          "source_url": "https://www.campaignasia.com/agencyportfolio/CaseStudyCampaign/Default.aspx?id=448479",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Ajans beyanı."
+        },
+        {
+          "text": "Kampanya Cannes'da 1 gümüş ve 3 altın aslan aldı.",
+          "source_label": "Campaign Asia ajans vaka sayfası",
+          "source_url": "https://www.campaignasia.com/agencyportfolio/CaseStudyCampaign/Default.aspx?id=448479",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Ajans beyanı."
+        }
+      ],
+      "score": 85,
+      "story": {
+        "label": "Kova özrü",
+        "pattern": "olay",
+        "headline": "KFC tavuğu bitince ne yaptı?",
+        "voice_model": "eleven_v4",
+        "world": "kova",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] KFC özrü kovaya yazdı. Hem de harfleri karıştırarak.",
+            "show": {
+              "type": "title",
+              "text": "Tavuk bitti,",
+              "sub": "özür ödül aldı."
+            }
+          },
+          {
+            "say": "Şubat 2018. İngiltere'de KFC'nin tavuğu bitti. Yüzlerce şube kapandı.",
+            "show": {
+              "type": "rule",
+              "strike": "Tavuk yok",
+              "text": "Şube kapalı."
+            }
+          },
+          {
+            "say": "KFC gazetelere tam sayfa bir özür verdi. Boş bir kova, üstündeki harflerin yeri değişmiş. Altında da kısa ve dürüst bir özür.",
+            "show": {
+              "type": "rule",
+              "strike": "Bahane",
+              "text": "Kısa bir özür."
+            }
+          },
+          {
+            "say": "Ajansın açıklamasına göre ilan 3 ayda 1 milyardan fazla erişime ulaştı. Cannes'da da 3 altın aslan aldı.",
+            "show": {
+              "type": "stat",
+              "value": "1 milyar+",
+              "label": "erişim · 3 ay · ajans beyanı",
+              "bar": 1,
+              "note": "KAYNAK: Campaign Asia"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "KFC hatayı saklamadı. Kısa, dürüst ve esprili bir özür öfkeyi paylaşılan bir şakaya çevirdi.",
+            "show": {
+              "type": "chips",
+              "title": "İşe yarayan",
+              "items": [
+                "Saklamadı",
+                "Kısa ve dürüst",
+                "Esprili"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Kargo gecikirse müşteriye hemen kısa bir mesaj at: ne oldu, ne zaman düzelecek. İndirim ekleme, sadece dürüst ol.",
+            "show": {
+              "type": "phone",
+              "app": "Senin mağazan",
+              "title": "Siparişin bir gün gecikecek.",
+              "body": "Ne oldu · ne zaman gelecek",
+              "time": "13:30"
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi 25 taktik için yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "1 milyar+"
+    },
+    {
+      "key": "tesco-metro-market",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Tesco",
+      "mechanism": "Ölü zamanı alışverişe çevirme",
+      "callypso_feature": "Kampanyalar (karekodla sepete ekle)",
+      "status": "dogrulandi",
+      "hooks": [
+        "Tesco metro duvarını markete çevirdi. Hem de rafsız",
+        "Tesco markete gelmeyene marketi götürdü",
+        "Tesco metro beklerken alışveriş yaptırdı"
+      ],
+      "cover": {
+        "line1": "Metro duvarı,",
+        "line2": "market oldu.",
+        "object": "metroda raf fotoğrafı",
+        "icon": "cart",
+        "theme": "warm",
+        "number": "%130"
+      },
+      "fact": "Tesco'nun Kore'deki zinciri Homeplus 2011'de Seul'deki bir metro istasyonuna 500 ürünlük raf fotoğrafları astı; ajansa göre online satışlar %130 arttı.",
+      "mechanism_lines": [
+        "Alışveriş, müşterinin zaten beklediği yere taşındı.",
+        "Ölü zaman sepete dönüştü."
+      ],
+      "action": [
+        "Kargo kutuna, broşürüne ve gönderilerine ürünü doğrudan sepete ekleyen bir karekod koy.",
+        "Karekod bir form açıyorsa KVKK aydınlatma metnini ekle."
+      ],
+      "insight": "Müşteri markete gelmiyorsa, market müşterinin beklediği yere gider.",
+      "question": "Senin müşterin en çok nerede bekliyor? 👇",
+      "tags": [
+        "#tesco",
+        "#eticaret"
+      ],
+      "facts": [
+        {
+          "text": "2011'de Seul'deki istasyonda 500 ürün sunuldu; saat 13'ten önce verilen sipariş aynı gün teslim edildi.",
+          "source_label": "Phys.org (AFP, 2011)",
+          "source_url": "https://phys.org/news/2011-08-korea-chain-virtual-subway-station.html",
+          "source_type": "press",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "text": "Sanal mağazalardan sonra online satışlar %130, kayıtlı uygulama kullanıcısı %76 arttı.",
+          "source_label": "Business Today (LBS vaka çalışması, 2015)",
+          "source_url": "https://www.businesstoday.in/magazine/lbs-case-study/story/case-study-tesco-virtually-created-new-market-based-on-country-lifestyle-143807-2015-02-06",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Rakamlar ajansın ödül başvurusuna dayanıyor."
+        }
+      ],
+      "score": 84,
+      "story": {
+        "label": "Metro marketi",
+        "pattern": "olay",
+        "headline": "Tesco metro duvarına neden raf astı?",
+        "voice_model": "eleven_v4",
+        "world": "metro",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Tesco metro duvarını markete çevirdi. Hem de rafsız.",
+            "show": {
+              "type": "title",
+              "text": "Metro duvarı,",
+              "sub": "market oldu."
+            }
+          },
+          {
+            "say": "2011, Güney Kore. Markete gidecek vakti olmayanlar, her gün metroda tren bekliyor.",
+            "show": {
+              "type": "rule",
+              "strike": "Markete vakit yok",
+              "text": "Ama metroda bekliyor."
+            }
+          },
+          {
+            "say": "Tesco'nun Kore'deki zinciri, Seul'deki bir istasyonun duvarına 500 ürünün raf fotoğrafını astı. Telefonla kodu okut, saat 13'ten önce sipariş ver, aynı gün kapına gelsin.",
+            "show": {
+              "type": "rule",
+              "strike": "Rafa git",
+              "text": "Kodu okut."
+            }
+          },
+          {
+            "say": "Ajansın ödül başvurusuna göre online satışlar yüzde 130 arttı.",
+            "show": {
+              "type": "stat",
+              "value": "%130",
+              "label": "online satış · ajans beyanı",
+              "bar": 1,
+              "note": "KAYNAK: Business Today (2015)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "Tesco alışverişi müşterinin zaten beklediği yere taşıdı. Ölü zaman sepete dönüştü.",
+            "show": {
+              "type": "chips",
+              "title": "Satan şey",
+              "items": [
+                "Bekleme anı",
+                "Tek okutma",
+                "Sepete ekle"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Kargo kutuna ve broşürüne ürünü doğrudan sepete ekleyen bir karekod koy.",
+            "show": {
+              "type": "phone",
+              "app": "Senin mağazan",
+              "title": "Okut, sepete eklensin.",
+              "body": "Kargo kutusu · broşür · gönderi",
+              "time": "13:30"
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi 25 taktik için yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "%130"
+    },
+    {
+      "key": "dimes-cam-sise",
+      "pillar": "A",
+      "funnel": "TOF",
+      "brand": "Dimes",
+      "mechanism": "Ambalajla kullanım anı yaratma",
+      "callypso_feature": "Ürün sayfası (kullanım anı)",
+      "status": "dogrulandi",
+      "hooks": [
+        "Dimes meyve suyunu cama koydu. Hem de kapaklı",
+        "Dimes şişeyi değiştirdi, satış bir yılda katlandı",
+        "Dimes'in yeni şişesi satışları büyüttü"
+      ],
+      "cover": {
+        "line1": "Şişeyi değiştirdi,",
+        "line2": "satış bir yılda katlandı.",
+        "object": "kapaklı cam şişe",
+        "icon": "bottle",
+        "theme": "warm",
+        "number": "10 milyon+"
+      },
+      "fact": "Capital'in 2005 haberine göre Dimes Mayıs 2003'te cam şişe ve açılıp kapanan kapağa geçti; şişeli ürün satışı 2002'de 5 milyon adetken 2003'te 10 milyonu aştı.",
+      "mechanism_lines": [
+        "Ambalaj ürünü taşınabilir yaptı: aç, iç, kapat.",
+        "Ürün masadan çıkıp günün içine girdi."
+      ],
+      "action": [
+        "Ürününün nerede ve nasıl kullanıldığını düşün; ambalajı o ana göre tasarla.",
+        "Değişikliği önce küçük bir partiyle dene, satışları karşılaştır."
+      ],
+      "insight": "Ambalaj, ürünün nerede tüketileceğine karar verir.",
+      "question": "Senin ürünün en çok nerede kullanılıyor? 👇",
+      "tags": [
+        "#dimes",
+        "#ambalaj"
+      ],
+      "facts": [
+        {
+          "text": "Capital'in 2005 haberine göre Dimes yeni cam şişeli ambalajını Mayıs 2003'te pazara sundu ve fliptap denilen açılıp kapanan kapak sistemine geçti.",
+          "source_label": "Capital (2005)",
+          "source_url": "https://www.capital.com.tr/yonetim/pazarlama/yeni-ambalaj-satisi-katlar-mi",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Pazarlama yöneticisi beyanı."
+        },
+        {
+          "text": "Habere göre şişeli ürünlerde satışlar 2002'de 5 milyon adetken 2003'te 10 milyon adeti aştı; artış %100'ün üzerinde.",
+          "source_label": "Capital (2005)",
+          "source_url": "https://www.capital.com.tr/yonetim/pazarlama/yeni-ambalaj-satisi-katlar-mi",
+          "source_type": "press",
+          "checked_at": "2026-12-12",
+          "note": "Rakamlar haberde kişiye atfedilmeden veriliyor; şirket kaynaklı."
+        }
+      ],
+      "score": 84,
+      "story": {
+        "label": "Cam şişe",
+        "pattern": "olay",
+        "headline": "Dimes şişeyi değiştirince ne oldu?",
+        "voice_model": "eleven_v4",
+        "world": "sise",
+        "segments": [
+          {
+            "say": "[warm, conversational, like telling a friend] Dimes meyve suyunu cama koydu. Hem de kapaklı.",
+            "show": {
+              "type": "title",
+              "text": "Şişeyi değiştirdi,",
+              "sub": "satış bir yılda katlandı."
+            }
+          },
+          {
+            "say": "Mayıs 2003. Dimes yeni ambalajını rafa çıkardı: üstünde logosu olan, ele oturan bir cam şişe.",
+            "show": {
+              "type": "rule",
+              "strike": "Sıradan ambalaj",
+              "text": "Ele oturan şişe."
+            }
+          },
+          {
+            "say": "Kapağı da değişti. Açılıp kapanan bir kapak: bir yudum iç, kapat, sonra yine iç.",
+            "show": {
+              "type": "rule",
+              "strike": "Tek seferlik",
+              "text": "Aç, iç, kapat."
+            }
+          },
+          {
+            "say": "Habere göre şişeli ürünlerin satışı 2002'de 5 milyon adetti. 2003'te 10 milyonu aştı.",
+            "show": {
+              "type": "stat",
+              "value": "10 milyon+",
+              "label": "adet · 2003 · şirket kaynaklı",
+              "bar": 1,
+              "note": "KAYNAK: Capital (2005)"
+            }
+          },
+          {
+            "say": "Hadi röntgenini çekelim.",
+            "show": {
+              "type": "xray",
+              "text": "Röntgen"
+            },
+            "mode": "xray"
+          },
+          {
+            "say": "İçindeki meyve suyu aynıydı. Ambalaj ürünü taşınabilir yaptı. Ürün masadan çıkıp günün içine girdi.",
+            "show": {
+              "type": "chips",
+              "title": "Satan şey",
+              "items": [
+                "Aynı meyve suyu",
+                "Aç-kapa kapak",
+                "Günün içinde"
+              ]
+            },
+            "mode": "light"
+          },
+          {
+            "say": "Ürününün nerede kullanıldığını düşün, ambalajı o ana göre tasarla. Önce küçük bir partiyle dene.",
+            "show": {
+              "type": "phone",
+              "app": "Senin mağazan",
+              "title": "Ürünün nerede kullanılıyor?",
+              "body": "Ambalajı o ana göre tasarla",
+              "time": "13:30"
+            }
+          },
+          {
+            "say": "Lazım olacak, kaydet. Bunun gibi 25 taktik için yorumlara REHBER yaz.",
+            "show": {
+              "type": "outro",
+              "caseNo": 0,
+              "cta": "Kaydet · Yorumlara REHBER yaz"
+            }
+          }
+        ]
+      },
+      "big_number": "10 milyon+"
     }
   ]
 }
