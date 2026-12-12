@@ -128,10 +128,10 @@ export function Iki({ script }: WorldProps) {
         {gen > 0 && (
           <g opacity={gen}>
             <g transform="translate(540,900)">
-              <rect x={-300} y={-120} width={600} height={240} rx={30} fill="#FFFFFF" stroke={L.ink} strokeWidth={5} />
-              <text x={-40} y={30} textAnchor="end" fontFamily="Outfit" fontWeight={800} fontSize={64} fill={L.ink}>Zayıflık</text>
-              <text x={10} y={30} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={80} fill={L.accent} opacity={plus}>+</text>
-              <text x={60} y={30} fontFamily="Outfit" fontWeight={800} fontSize={64} fill={L.good} opacity={plus}>söz</text>
+              <rect x={-340} y={-120} width={680} height={240} rx={30} fill="#FFFFFF" stroke={L.ink} strokeWidth={5} />
+              <text x={-10} y={30} textAnchor="end" fontFamily="Outfit" fontWeight={800} fontSize={64} fill={L.ink}>Zayıflık</text>
+              <text x={35} y={30} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={80} fill={L.accent} opacity={plus}>+</text>
+              <text x={80} y={30} fontFamily="Outfit" fontWeight={800} fontSize={64} fill={L.good} opacity={plus}>söz</text>
             </g>
             <text x={540} y={1240} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={56} fill={L.ink}>Söyle ve söz ver.</text>
           </g>
