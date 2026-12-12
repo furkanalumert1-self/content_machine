@@ -77,7 +77,7 @@ export function Nugget({ script }: WorldProps) {
           <g opacity={hook}>
             <Phone x={360} y={860} s={0.95}>
               <Retweet x={0} y={-120} s={2.2} c={MAVI} />
-              <text y={60} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={66} fill={L.ink}>{fmt(18_000_000 * Math.min(1, t / 2.5))}</text>
+              <text y={60} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={50} fill={L.ink}>{fmt(18_000_000 * Math.min(1, t / 2.5))}</text>
               <text y={120} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={24} fill={L.muted}>RETWEET?</text>
             </Phone>
             <Box x={820} y={1180} s={1} />
@@ -146,7 +146,7 @@ export function Nugget({ script }: WorldProps) {
               {[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={[-40, 40, -40, 40, 0, -40][i]} cy={[-40, 40, 40, -40, 0, 0][i]} r={14} fill={L.ink} transform={`rotate(${t * 30})`} />)}
               {Array.from({ length: 8 }, (_, i) => {
                 const a = (i / 8) * Math.PI * 2;
-                return <Figure key={i} x={Math.cos(a) * 320} y={Math.sin(a) * 260 + 60} s={0.45} c={L.ink} face={Math.cos(a) > 0 ? -1 : 1} />;
+                return <Figure key={i} x={Math.cos(a) * 320} y={Math.sin(a) * 220 + 20} s={0.45} c={L.ink} face={Math.cos(a) > 0 ? -1 : 1} />;
               })}
             </g>
             <text x={540} y={1260} textAnchor="middle" fontFamily="Outfit" fontWeight={800} fontSize={60} fill={L.ink}>Oyun kur.</text>
