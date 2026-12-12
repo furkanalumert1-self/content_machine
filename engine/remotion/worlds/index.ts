@@ -12,6 +12,8 @@ import { Cezve } from './Cezve.tsx';
 import { Kova } from './Kova.tsx';
 import { Metro } from './Metro.tsx';
 import { Sise } from './Sise.tsx';
+import { Kemer } from './Kemer.tsx';
+import { Godiva } from './Godiva.tsx';
 import { Alici } from './Alici.tsx';
 import { Cizim } from './Cizim.tsx';
 import { Depo } from './Depo.tsx';
@@ -65,4 +67,6 @@ export const WORLDS: Record<string, ComponentType<WorldProps>> = {
   kova: Kova,
   metro: Metro,
   sise: Sise,
+  kemer: Kemer,
+  godiva: Godiva,
 };
